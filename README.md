@@ -9,7 +9,7 @@ Audit a whole site and get a report you can hand to a client, find quick wins in
 ![works with](https://img.shields.io/badge/works%20with-Claude%20%C2%B7%20Codex%20%C2%B7%20Cursor-121212)
 ![license: CC BY-NC-SA 4.0](https://img.shields.io/badge/license-CC%20BY--NC--SA%204.0-lightgrey)
 
-[Install in one prompt](#install-in-one-prompt) · [What an audit gives you](#what-an-audit-gives-you) · [All 18 skills](#the-18-skills) · [Example report](https://jakezward.github.io/seo-audit-skill/examples/example.com/seo-audit-example.com.html)
+[Install in one prompt](#install-in-one-prompt) · [What an audit gives you](#what-an-audit-gives-you) · [All 18 skills](#the-18-skills) · [Example report](https://jakezward.github.io/seo-audit-skill/)
 
 <img src="docs/img/cover.png" alt="Cover slide of an SEO audit report made by the seo-audit skill" width="860">
 
@@ -83,7 +83,7 @@ Say "audit my site" and `seo-audit` crawls every page (not a sample), checks eac
 </tr>
 </table>
 
-The report uses the audited site's own logo (found and checked automatically, never a broken image), a clean white look with one orange accent, and works in light and dark mode, on phones and in print. Open the [example report](https://jakezward.github.io/seo-audit-skill/examples/example.com/seo-audit-example.com.html) for a made-up site.
+The report uses the audited site's own logo (found and checked automatically, never a broken image), a clean white look with one orange accent, and works in light and dark mode, on phones and in print. Open the [example report](https://jakezward.github.io/seo-audit-skill/) for a made-up site.
 
 ## The 18 skills
 
