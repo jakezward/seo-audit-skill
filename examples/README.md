@@ -1,6 +1,6 @@
 # Example: seo-audit output
 
-`example.com/` is the report the `seo-audit` skill makes, for a made-up site. [Open the live example](https://jakezward.github.io/seo-skills/examples/example.com/seo-audit-example.com.html) (or download `seo-audit-example.com.html` and open it in a browser): arrow keys move between slides, and the buttons at the bottom switch to a grid, dark mode or full screen.
+`example.com/` is the report the `seo-audit` skill makes, for a made-up site. [Open the live example](https://jakezward.github.io/seo-audit-skill/examples/example.com/seo-audit-example.com.html) (or download `seo-audit-example.com.html` and open it in a browser): arrow keys move between slides, and the buttons at the bottom switch to a grid, dark mode or full screen.
 
 A real run puts four linked files in one folder, all with the same job numbers (J01, J02...):
 

@@ -9,7 +9,7 @@ Audit a whole site and get a report you can hand to a client, find quick wins in
 ![works with](https://img.shields.io/badge/works%20with-Claude%20%C2%B7%20Codex%20%C2%B7%20Cursor-121212)
 ![license: CC BY-NC-SA 4.0](https://img.shields.io/badge/license-CC%20BY--NC--SA%204.0-lightgrey)
 
-[Install in one prompt](#install-in-one-prompt) · [What an audit gives you](#what-an-audit-gives-you) · [All 18 skills](#the-18-skills) · [Example report](https://jakezward.github.io/seo-skills/examples/example.com/seo-audit-example.com.html)
+[Install in one prompt](#install-in-one-prompt) · [What an audit gives you](#what-an-audit-gives-you) · [All 18 skills](#the-18-skills) · [Example report](https://jakezward.github.io/seo-audit-skill/examples/example.com/seo-audit-example.com.html)
 
 <img src="docs/img/cover.png" alt="Cover slide of an SEO audit report made by the seo-audit skill" width="860">
 
@@ -20,7 +20,7 @@ Audit a whole site and get a report you can hand to a client, find quick wins in
 Paste this into Claude Code, Codex, Cursor or any coding agent:
 
 ```text
-Install the Claude SEO skills from https://github.com/jakezward/seo-skills
+Install the Claude SEO skills from https://github.com/jakezward/seo-audit-skill
 
 1. Download the repo to a temporary folder (git clone --depth 1, or the zip from the Releases page).
 2. Copy every folder inside its skills/ folder into the folder my agent loads skills from:
@@ -41,17 +41,17 @@ If the skills don't show up straight away, restart your agent.
 **Claude Code, as a plugin**
 
 ```text
-/plugin marketplace add jakezward/seo-skills
+/plugin marketplace add jakezward/seo-audit-skill
 /plugin install onsite-seo-skills@onsite-seo-skills
 ```
 
 **Any agent, with the skills CLI**
 
 ```bash
-npx skills add jakezward/seo-skills
+npx skills add jakezward/seo-audit-skill
 ```
 
-**Claude app (web or desktop)**: download [onsite-seo-skills.zip](https://github.com/jakezward/seo-skills/releases/latest/download/onsite-seo-skills.zip) (or just the audit: [seo-audit.zip](https://github.com/jakezward/seo-skills/releases/latest/download/seo-audit.zip)), then open Plugins, Add, Upload plugin. All 18 install at once. On the older layout, upload the zips in its `one-by-one/` folder under Customize, Skills.
+**Claude app (web or desktop)**: download [onsite-seo-skills.zip](https://github.com/jakezward/seo-audit-skill/releases/latest/download/onsite-seo-skills.zip) (or just the audit: [seo-audit.zip](https://github.com/jakezward/seo-audit-skill/releases/latest/download/seo-audit.zip)), then open Plugins, Add, Upload plugin. All 18 install at once. On the older layout, upload the zips in its `one-by-one/` folder under Customize, Skills.
 
 **By hand**: copy the folders in `skills/` into your agent's skills folder.
 
@@ -83,7 +83,7 @@ Say "audit my site" and `seo-audit` crawls every page (not a sample), checks eac
 </tr>
 </table>
 
-The report uses the audited site's own logo (found and checked automatically, never a broken image), a clean white look with one orange accent, and works in light and dark mode, on phones and in print. Open the [example report](https://jakezward.github.io/seo-skills/examples/example.com/seo-audit-example.com.html) for a made-up site.
+The report uses the audited site's own logo (found and checked automatically, never a broken image), a clean white look with one orange accent, and works in light and dark mode, on phones and in print. Open the [example report](https://jakezward.github.io/seo-audit-skill/examples/example.com/seo-audit-example.com.html) for a made-up site.
 
 ## The 18 skills
 
