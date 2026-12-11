@@ -1,0 +1,8 @@
+{
+  "name": "onsite-seo-skills",
+  "version": "0.1.0",
+  "description": "18 SEO skills for Claude: a full site audit with an HTML report, Search Console and GA4 insights, AI search and local SEO. Work with Onsite MCP, your own Google data, or no data.",
+  "author": { "name": "Onsite", "url": "https://onsite.so" },
+  "license": "CC-BY-NC-SA-4.0",
+  "keywords": ["seo", "search-console", "ga4", "geo", "ai-search", "content"]
+}

@@ -1,0 +1,11 @@
+# build output
+dist/
+*.zip
+# python
+__pycache__/
+*.pyc
+# audit runs made while testing (keep examples/ only)
+crawl/
+/seo-audit-*/
+# os
+.DS_Store

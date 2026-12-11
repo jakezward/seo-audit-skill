@@ -1,0 +1,11 @@
+{
+  "name": "onsite-seo-skills",
+  "owner": { "name": "Onsite", "url": "https://onsite.so" },
+  "plugins": [
+    {
+      "name": "onsite-seo-skills",
+      "source": "./",
+      "description": "18 SEO skills: a full site audit with an HTML report, Search Console and GA4 insights, AI search and local SEO."
+    }
+  ]
+}
