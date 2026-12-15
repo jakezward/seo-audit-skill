@@ -1,6 +1,6 @@
 <div align="center">
 
-# AI SEO Skills
+# SEO Audit Skills
 
 **18 free SEO skills for Claude, Codex, Cursor and any agent that reads skills.**<br>
 Audit a whole site and get a report you can hand to a client, find quick wins in Search Console, explain a traffic drop, and get cited in AI answers.
